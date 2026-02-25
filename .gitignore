@@ -1,0 +1,12 @@
+Debug/
+Release/
+*.o
+*.d
+*.map
+*.elf
+*.bin
+*.hex
+*.list
+.settings/
+.cproject
+.project
